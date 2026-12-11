@@ -1,3 +1,7 @@
+## 1.1.0-ljt.16
+
+- Fix `default_entity_id` in MQTT discovery: dots in Larnitech area or item names are now replaced with `_` in `to_id`, so Home Assistant no longer warns about an invalid entity ID domain.
+
 ## 1.1.0-ljt.15
 
 - Add Larnitech `light-scheme` support as Home Assistant switches.
