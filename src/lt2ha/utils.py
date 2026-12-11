@@ -23,6 +23,7 @@ def to_id(string: str) -> str:
         .replace(" ", "_")
         .replace("-", "_")
         .replace(":", "_")
+        .replace(".", "_")
     )
 
 
